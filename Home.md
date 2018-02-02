@@ -33,5 +33,5 @@ https://hconnect.hanyang.ac.kr/2017_ELE3021_13064/2017_ELE3021_2013011509/wikis/
 [OS]
 ==
 [OS]:
-https://hconnect.hanyang.ac.kr/2017_ELE3021_13064/2017_ELE3021_2013011509/wikis/project-4-:-file-system
+https://github.com/JRalph2828/project/wiki/OS
 
