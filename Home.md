@@ -26,12 +26,11 @@ https://hconnect.hanyang.ac.kr/2017_ELE3021_13064/2017_ELE3021_2013011509/wikis/
 [Database Systems]
 ==
 [Database Systems]:
-https://hconnect.hanyang.ac.kr/2017_ELE3021_13064/2017_ELE3021_2013011509/wikis/project-4-:-file-system
+https://github.com/JRalph2828/project/wiki/DB
 
 
-
-[OS]
+[Operating System]
 ==
-[OS]:
+[Operating System]:
 https://github.com/JRalph2828/project/wiki/OS
 
