@@ -132,8 +132,6 @@ pthread_mutex_unlock(&mutex);
 *  Only wait for writer lock.
 *  Many reader locks can be lock holder.
 
-*
-
 1.  When thread calls reader_lock(), insert it self in waiting list.
 ~~~
      insert_node(self, true, tid);
@@ -220,7 +218,7 @@ self->readers--;
 ~~~
 
 2.  Erase current lock holder's tid in record's own_tid.
->~~~
+~~~
 self->own_tid.erase(tid);
 ~~~
 
@@ -239,11 +237,13 @@ self->own_tid.erase(tid);
 *  Only one write lock can be a lock holder.
 
 1.  When thread calls writer_lock(), insert itself in waiting list with write flag and tid.
+
 ~~~
 insert_node(self, false, tid);
 ~~~
 
 2.  Check number of wait node in front of me
+
 ~~~
      int pre_waiter = 0;
      node *pos = self->head->next;
@@ -254,13 +254,16 @@ insert_node(self, false, tid);
 ~~~
 
 3.  Check if there is ant lock holders or pre waiter.
+
 ~~~
 if(self->readers || self->writers || pre_waiter){
 ...
 ~~~
 
 4.  If 3 is true, check Dead Lock by dead_lock().
+
 5.  If Dead Lock exists, do roll back and return.
+
 ~~~
 ...
         if(dead_lock_check(tid, self->rid)){
@@ -271,6 +274,7 @@ if(self->readers || self->writers || pre_waiter){
 ~~~
 
 6.  If Dead lock doesn't exist, increase record's write_waiters and insert it's tid in record's wait tid list.
+
 ~~~
 ...
         self->write_waiters++;
@@ -279,7 +283,9 @@ if(self->readers || self->writers || pre_waiter){
 ~~~
 
 7.  After 6, in while(1) call pthread_cond_wait() and sleep until get it's cond_signal.
+
 8.  If get cold_signal but ant lock holder exists or pre waiter exists, pthread_cond_wait again.
+
 ~~~
 ...
          while(1){
@@ -299,6 +305,7 @@ if(self->readers || self->writers || pre_waiter){
 ~~~
 
 9.  After 8, decrease record's write_waiters.
+
 ~~~
 ...
         self->write_waiters--;
@@ -306,8 +313,11 @@ if(self->readers || self->writers || pre_waiter){
 ~~~
 
 10.  Delete node from waiting list and from record's wait tid list.
+
 11.  Insert tid into record's own_tid list.
+
 12.  Set isReader as false and increase writer lock holder number.
+
 ~~~
      delete_node(pos);
      self->wait_list_tid.erase(tid);
@@ -317,24 +327,30 @@ if(self->readers || self->writers || pre_waiter){
 ~~~
  
 ### writer_unlock()
+
 1.  When thread calls writer_unlock(), decrease writer lock holder number.
+
 ~~~
 self->writers--;
 ~~~
 
 2.  Erase current lock holder's tid in record's own_tid.
+
 ~~~
 self->own_tid.erase(tid);
 ~~~
 
 3. Check if there is a waiting node and first waiting node is writer.
+
 4. If 3 is true wake up first node.
+
 ~~~
 if(self->head->next != NULL && self->head->next->isReader == false)
          pthread_cond_signal(&self->head->next->myCond);
 ~~~
 
 5. Else if there is a waiting node (then that nodes should be waiting read node), wake up nodes until meet first waiting write node.
+
 ~~~
     else if(self->head->next != NULL){
          node *temp = self->head;
