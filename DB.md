@@ -9,7 +9,7 @@
 ==
 [Project_4 : Natural Join With Buffer Management]: https://github.com/JRalph2828/project/wiki/DB-Project_4-:-Natural-Join-With-Buffer-Management
 
-[Project_FINAL : Recovery] [3]
+[Project_FINAL : Recovery]
 ==
-[3]:
-https://hconnect.hanyang.ac.kr/2017_ITE2038_11735/2017_ITE2038_2013011509/wikis/project-final-:-recovery
+[Project_FINAL : Recovery]:
+https://github.com/JRalph2828/project/wiki/DB-Project_FINAL-:-Recovery
