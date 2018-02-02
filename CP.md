@@ -1,9 +1,9 @@
 **Multi-Core**
 ==
 
-[Project_1 : Aho-corasick with multi-thread using thread pool] [1]
+[Project_1 : Aho-corasick with multi-thread using thread pool]
 ==
-[1]:https://hconnect.hanyang.ac.kr/2017_ITE4065_10074/2017_ITE4065_2013011509/wikis/project-1
+[Project_1 : Aho-corasick with multi-thread using thread pool]:https://github.com/JRalph2828/project/wiki/CP-Project_1-:-Aho-corasick-with-multi-thread-using-thread-pool
 
 [Project_2 : two Phase lock(2PL) with multi-thread] [2]
 ==
