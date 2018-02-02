@@ -1,4 +1,4 @@
-**Project**
+**Project Wiki**
 ==
 
 [Computer Architecture]
