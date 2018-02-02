@@ -4,7 +4,7 @@
 [Project_2 : MLFQ and STRIDE scheduling]
 ==
 [Project_2 : MLFQ and STRIDE scheduling]:
-https://hconnect.hanyang.ac.kr/2017_ELE3021_13064/2017_ELE3021_2013011509/wikis/project-2-:-mlfq-and-stride-scheduling
+https://github.com/JRalph2828/project/wiki/Project_2-:-MLFQ-and-Stride-scheduling
 
 
 
