@@ -1,4 +1,4 @@
-**Multi-Core**
+**Concurrent Programming**
 ==
 
 [Project_1 : Aho-corasick with multi-thread using thread pool]
