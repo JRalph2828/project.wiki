@@ -13,6 +13,6 @@
 ==
 [Project_3 : Wait free snap shot]:https://github.com/JRalph2828/project/wiki/CP-Project_3-:-Wait-free-snapshot
 
-[Project_4 : Wait free Maria DB] [4]
+[Project_4 : Wait free Maria DB]
 ==
-[4]:https://hconnect.hanyang.ac.kr/2017_ITE4065_10074/2017_ITE4065_2013011509/wikis/project-4-:-wait-free-maria-db
+[Project_4 : Wait free Maria DB]:https://github.com/JRalph2828/project/wiki/CP-Project_4-:-Wait-Free-Maria-DB
