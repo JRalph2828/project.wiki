@@ -167,7 +167,7 @@ do {\
 *  For this project, use `oltp_read_only.lua`.
 *  In my local - original vs lock free insert as same thread number as 15.
 *  `origin`
-￼![Pasted_Graphic_2](/uploads/a2a2c795dec70622b2360043162f8db8/Pasted_Graphic_2.tiff)
+![](https://github.com/JRalph2828/project/blob/master/images/Maria_1.png)
 *  `lock free insert`
 ![Pasted_Graphic_3](/uploads/0e54c8c7d35d6917e6995be5d4e3c49e/Pasted_Graphic_3.tiff)
 
