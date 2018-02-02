@@ -448,12 +448,12 @@ bool writer_lock(struct rwlock *self, int tid) {
 
 
 case1 : one lock holder
-![스크린샷_2017-10-19_오후_3.25.01](/uploads/9dfcd6dea898bdeda5665755b964a71a/스크린샷_2017-10-19_오후_3.25.01.png)
-![스크린샷_2017-10-20_오후_3.25.53](/uploads/0765ca28efdef3fc25d9a7a2337e39c9/스크린샷_2017-10-20_오후_3.25.53.png)
+![](https://github.com/JRalph2828/project/blob/master/images/2PL_4.png)
+![](https://github.com/JRalph2828/project/blob/master/images/2PL_5.png)
 
 case2 : more than two lock holders
-![스크린샷_2017-10-19_오후_3.37.09](/uploads/8e7de4b43ca620ba23c1834142722e92/스크린샷_2017-10-19_오후_3.37.09.png)
-![스크린샷_2017-10-20_오후_3.27.28](/uploads/92ce209e70be7a2cee593ba4e4f70171/스크린샷_2017-10-20_오후_3.27.28.png)
+![](https://github.com/JRalph2828/project/blob/master/images/2PL_6.png)
+![](https://github.com/JRalph2828/project/blob/master/images/2PL_7.png)
 
 ### Roll Back
 
