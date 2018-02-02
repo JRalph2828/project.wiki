@@ -124,7 +124,7 @@ pthread_mutex_unlock(&mutex);
 *  Thread id variable as tid, flag for writer lock or reader lock as isReader.
 *  Pthread_cond.
 
-![2PL_1](./images/2PL_1.png)
+![](https://github.com/JRalph2828/project/blob/master/images/2PL_1.png)
 
 ### reader_lock()
 
