@@ -228,7 +228,7 @@ self->own_tid.erase(tid);
          pthread_cond_signal(&self->head->next->myCond);
 ~~~
 
-![스크린샷_2017-10-19_오후_1.38.00](/uploads/73fa9426a933728b8f2e54e1db53b999/스크린샷_2017-10-19_오후_1.38.00.png)
+![](https://github.com/JRalph2828/project/blob/master/images/2PL_2.png)
 
 ### writer_lock()
 
@@ -368,7 +368,7 @@ if(self->head->next != NULL && self->head->next->isReader == false)
      }
 ~~~
 
-![스크린샷_2017-10-19_오후_3.15.37](/uploads/7d30a5a71bdf36f120eb1db755f3d152/스크린샷_2017-10-19_오후_3.15.37.png)
+![](https://github.com/JRalph2828/project/blob/master/images/2PL_3.png)
 
 ### Dead Lock check
 
