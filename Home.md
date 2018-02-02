@@ -11,7 +11,7 @@ https://hconnect.hanyang.ac.kr/2017_ELE3021_13064/2017_ELE3021_2013011509/wikis/
 [Concurrent Programming]
 ==
 [Concurrent Programming]:
-https://hconnect.hanyang.ac.kr/2017_ELE3021_13064/2017_ELE3021_2013011509/wikis/project-3-:-light-weight-process
+https://github.com/JRalph2828/project/wiki/CP
 
 
 
