@@ -5,13 +5,13 @@ This mark down is for design wait free snapshot
 --------------------------------------
 ### Wait free snapshot
 
->*  Each thread take a snapshot two times.
->*  Compare two snap shot, take it if two snap shots are same.
->~~~
+*  Each thread take a snapshot two times.
+*  Compare two snap shot, take it if two snap shots are same.
+~~~
             while(1){
                 new_copy = collect();
                 vector<int> result(size);
->
+
                 for(int i = 0; i < size; i++){
                     if(old_copy[i].stamp != new_copy[i].stamp){
                         if(moved[i]){
@@ -27,17 +27,15 @@ This mark down is for design wait free snapshot
                         }
                     }
                 }
->
+
                 for(int i = 0; i < size; i++)
                     result[i] = new_copy[i].value;
                 return result;
             }
         };
->~~~
+~~~
 
-*
+* Below is the chart
+![](https://github.com/JRalph2828/project/blob/master/images/WF_1.png)
 
->* Below is the chart
-![스크린샷_2017-11-06_오후_10.26.54](/uploads/ec48ca8ada77d20b6113c91b077e8104/스크린샷_2017-11-06_오후_10.26.54.png)
-
-![스크린샷_2017-11-06_오후_10.29.45](/uploads/96c67683953d281c6109418e3990629d/스크린샷_2017-11-06_오후_10.29.45.png)
+![](https://github.com/JRalph2828/project/blob/master/images/WF_2.png)
