@@ -1,5 +1,5 @@
 # Project_4 : Big File System
-This mark down is for design new thread that called LWP
+This mark down is for design Big File System
 
 ## Prerequisite
 --------------------------------------
