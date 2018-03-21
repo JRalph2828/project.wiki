@@ -174,7 +174,7 @@ uint64_t find_leaf_page(int table_id, int64_t key){
 ### Result
 
 >  Insert - sequential & random
-![스크린샷_2017-11-22_오후_9.07.10](/uploads/649f334f6bfde9b9dec66016fd6a0f40/스크린샷_2017-11-22_오후_9.07.10.png)
+![](https://hconnect.hanyang.ac.kr/2017_ITE2038_11735/2017_ITE2038_2013011509/uploads/649f334f6bfde9b9dec66016fd6a0f40/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7_2017-11-22_%EC%98%A4%ED%9B%84_9.07.10.png)
 
 *  The buffer pool size of best performance is 16 both of graphs.
 *  As sequential,
