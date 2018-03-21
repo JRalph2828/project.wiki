@@ -93,5 +93,5 @@ typedef struct Buffer_{
     }
 ~~~
 
-![스크린샷_2017-12-05_오전_1.55.32](/uploads/03c32457f32c7b28265574ddf7710b33/스크린샷_2017-12-05_오전_1.55.32.png)
+![](https://github.com/JRalph2828/project/blob/master/images/DB_4_1.png?raw=true)
 
