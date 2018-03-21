@@ -47,6 +47,8 @@ typedef struct Buffer_{
 *  If output buffer is full, flush buffer to disk.
 *  Either table 1 or table 2's sibling offset is 0, that means the last leaf page. So join is completed.
 
+![](https://github.com/JRalph2828/project/blob/master/images/DB_4_1.png?raw=true)
+
 ~~~
      while(!is_done){
          while(page_1.set.pair[i].key < page_2.set.pair[j].key){
@@ -93,5 +95,5 @@ typedef struct Buffer_{
     }
 ~~~
 
-![](https://github.com/JRalph2828/project/blob/master/images/DB_4_1.png?raw=true)
+
 
