@@ -183,7 +183,7 @@ uint64_t find_leaf_page(int table_id, int64_t key){
 *  Compare 16 and no buffer there is *fewer performance improvements*.
 
 >  Delete - sequential & reversal & random
-![스크린샷_2017-11-22_오후_9.07.17](/uploads/1a0f7a138948b00462ed460c777b381a/스크린샷_2017-11-22_오후_9.07.17.png)
+![](https://github.com/JRalph2828/project/blob/master/images/DB_3_2.png?raw=true)
 
 *  The buffer pool size of best performance is 16 both of sequential & reversal, 24 in random.
 *  As sequential,
@@ -214,4 +214,4 @@ uint64_t find_leaf_page(int table_id, int64_t key){
 2.  Second, when the buffer pool size is large may be the frames are not in the cache like L1 cache and that may cause bad performance.
 
 3.  At last, in delete sequential size 1600 is faster than no buffer. In my design when coalescing occur target page get element from it's right sibling. So when delete sequential, the pages from root to first leaf are always in buffer pool. So the cost of traverse target page in buffer pool is low and lower I/O occurs that makes size 1600 is faster than no buffer.
-![스크린샷_2017-11-22_오후_10.32.37](/uploads/052c6f489e3edc2016601edf9208ef74/스크린샷_2017-11-22_오후_10.32.37.png)
+![](https://github.com/JRalph2828/project/blob/master/images/DB_3_3.png?raw=true)
