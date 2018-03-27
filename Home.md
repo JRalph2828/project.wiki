@@ -3,7 +3,7 @@
 
 [Computer Architecture]
 ==
-[Computer Architecture]:
+
 
 
 
@@ -17,7 +17,7 @@ https://github.com/JRalph2828/project/wiki/CP
 
 [Data Communication]
 ==
-[Data Communication]:
+
 
 
 
