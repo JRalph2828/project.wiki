@@ -1,8 +1,7 @@
 **Project Wiki**
 ==
 
-[Computer Architecture]
-==
+
 
 
 
@@ -13,10 +12,6 @@
 [Concurrent Programming]:
 https://github.com/JRalph2828/project/wiki/CP
 
-
-
-[Data Communication]
-==
 
 
 
